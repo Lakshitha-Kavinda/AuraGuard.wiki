@@ -17,5 +17,15 @@ Week 01
 
 - Find about the difference types of filters
 
+## Types of Filters to Improve RSSI Reliability
+
+| Filter Type               | Description                                                                                  | Pros                               | Cons                                  |
+|---------------------------|----------------------------------------------------------------------------------------------|-----------------------------------|--------------------------------------|
+| **Moving Average Filter**  | Calculates the average of the last N RSSI samples.                                          | Simple, smooths short-term noise  | Introduces lag, equal weight to all samples |
+| **Exponential Moving Average (EMA)** | Applies a weighted average giving more importance to recent samples.                      | Easy to implement, responsive     | Smoothing depends on alpha parameter |
+| **Kalman Filter**          | A recursive Bayesian filter estimating the true RSSI by modeling noise and measurement errors. | Very accurate, adapts dynamically | More complex, requires tuning        |
+| **Median Filter**          | Takes the median value of the last N samples to reduce spikes and outliers.                  | Removes spikes effectively        | Less smoothing of gradual changes    |
+| **Low-pass Filter**        | Allows low-frequency components (stable signal) and blocks high-frequency noise.             | Good for continuous signals       | May delay signal response             |
+| **Gaussian Filter**        | Weights samples based on Gaussian distribution to smooth the RSSI values.                     | Smooth and effective              | Computationally more expensive        |
 
 
