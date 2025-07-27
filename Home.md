@@ -1,7 +1,7 @@
 ### Version 1
 
 Week 01
-###### Research about the different characteristics of BLE that can be used for distance estimation.
+##### Research about the different characteristics of BLE that can be used for distance estimation and its ability to implement in ESP32
   - RSSI (Received signal strength) ✅
   - AoA (Angle of Arrival) 
   - ToF (Time of flight)
