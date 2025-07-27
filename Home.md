@@ -2,10 +2,10 @@
 
 Week 01
 ###### Research about the different characteristics of BLE that can be used for distance estimation.
--RSSI (Received signal strength) ✅
--AoA (Angle of Arrival) 
--ToF (Time of flight)
--Received Power level : The actual power received by Antenna.
+  - RSSI (Received signal strength) ✅
+  - AoA (Angle of Arrival) 
+  - ToF (Time of flight)
+  - Received Power level : The actual power received by Antenna.
 
 | Characteristic               | Supported by ESP32 | Usable for Distance Estimation | Notes                                                                                   |
 |------------------------------|--------------------|-------------------------------|-----------------------------------------------------------------------------------------|
