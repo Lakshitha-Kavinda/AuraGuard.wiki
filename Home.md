@@ -33,5 +33,5 @@ Week 01
 
 ## BOM 
 
-| Component | Number of items | Unit price  | Reference
-| 0.96 inch 128X64 OLED Display Module Blue I2C IIC (DM0037) | 2 | Rs. 560
+| Component | Number of items | Unit price  | Reference |
+| 0.96 inch 128X64 OLED Display Module Blue I2C IIC (DM0037) | 2 | Rs. 560 |
