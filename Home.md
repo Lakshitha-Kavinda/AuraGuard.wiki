@@ -30,3 +30,8 @@ Week 01
 | **Gaussian Filter**        | Weights samples based on Gaussian distribution to smooth the RSSI values.                     | Smooth and effective              | Computationally more expensive        |
 
 
+
+## BOM 
+
+| Component | Number of items | Unit price  | Reference
+| 0.96 inch 128X64 OLED Display Module Blue I2C IIC (DM0037) | 2 | Rs. 560
