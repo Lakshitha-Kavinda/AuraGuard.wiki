@@ -1,4 +1,4 @@
-### Version 1
+## Version 1
 
 Week 01
 ##### Research about the different characteristics of BLE that can be used for distance estimation and its ability to implement in ESP32
@@ -29,6 +29,8 @@ Week 01
 | **Low-pass Filter**        | Allows low-frequency components (stable signal) and blocks high-frequency noise.             | Good for continuous signals       | May delay signal response             |
 | **Gaussian Filter**        | Weights samples based on Gaussian distribution to smooth the RSSI values.                     | Smooth and effective              | Computationally more expensive        |
 
+## System Architecture
+<img width="1660" height="980" alt="Blank diagram" src="https://github.com/user-attachments/assets/db382b47-3df2-4eab-98e6-aa7e78d0548d" />
 
 
 ## BOM 
