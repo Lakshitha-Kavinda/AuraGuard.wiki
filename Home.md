@@ -38,5 +38,6 @@ Week 01
 
 | Component | Number of items | Unit price  | Reference |
 |---------------------------------|---------------------------|--------------|-----------------|
-| 0.96 inch 128X64 OLED Display Module Blue I2C IIC (DM0037) [ ] | 2 | Rs. 560 | https://tronic.lk/product/0-96-inch-128x64-oled-display-module-blue-i2c-iic|
-|Vibration motor module [ ] | 1 | Rs. 700 | https://s.daraz.lk/s.L4nY  |
+| 0.96 inch 128X64 OLED Display Module Blue I2C IIC (DM0037)  | 2 | Rs. 560 | https://tronic.lk/product/0-96-inch-128x64-oled-display-module-blue-i2c-iic|
+|Vibration motor module  | 1 | Rs. 700 | https://s.daraz.lk/s.L4nY  |
+|Push buttons | 4 | Rs. 20 | ----------  |
