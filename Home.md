@@ -30,7 +30,13 @@ Week 01
 | **Gaussian Filter**        | Weights samples based on Gaussian distribution to smooth the RSSI values.                     | Smooth and effective              | Computationally more expensive        |
 
 ## System Architecture
-<img width="1000" height="500" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/16cc1017-c0ab-44d9-9857-4bb47fcf9417" />
+
+### Software Architecture
+<img width="1135" height="432" alt="image" src="https://github.com/user-attachments/assets/b3d34904-8890-41da-8600-e5e1cb619c27" />
+
+### Hardware Architecture
+
+<img width="1109" height="362" alt="image" src="https://github.com/user-attachments/assets/f276d2f5-4073-4354-a8c4-ec72863fa441" />
 
 
 
