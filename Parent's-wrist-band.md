@@ -10,5 +10,6 @@
 - Set distance thresholds ✅
 - Enable Disable of vibration functionality.
 - Snooze the vibration function.
+- Bluetooth disconnection function
 
 
